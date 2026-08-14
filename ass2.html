@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style> input, select{width:80%; padding:15px; margin-block:16px;} </style>
+</head>
+<body style="font-family: calibri;">
+        <center><h1 style=" color:#003366;">THE ELITE ACADEMY STUDENT ADMISSION FORM</h1></center>
+        <center><p style="color:#003366; font-size:18px;">Please complete the admission form below using accurate information.</p></center>
+        <center><span style="color: red;">*</span><span style="color: #003366;">ALL fields are required.</span><span style="color: red;">*</span></center><br>
+
+    <form style=" color:white; background-color:#003366; width:42%; margin:auto; border:2px solid black; padding:50px; border-radius:20px;">
+
+        <center><h3>STUDENT INFORMATION</h3></center><br><hr><br>
+
+            <label for="firstname">First Name</label><br>
+            <input type="text" id="firstname" placeholder="Enter first name"><br>
+
+            <label for="lastname">Last Name</label><br>
+            <input type="text" id="lastname" placeholder="Enter last name"><br>
+
+            <label for="middlename">Middle Name</label><br>
+            <input type="text" id="middlename" placeholder="Enter middle name"><br>
+
+            <label for="dob">Date of Birth</label><br>
+            <input type="date" id="dob"><br><br>
+
+            <label>Gender</label><br>
+                <input type="radio" name="gender" style="width:auto;"> Male
+                <input type="radio" name="gender" style="width:auto;"> Female<br><br>
+
+            <label for="class">Class Applying For</label><br>
+                <select id="class">
+                <option>Select Class</option>
+                <option>JSS1</option>
+                <option>JSS2</option>
+                <option>JSS3</option>
+                <option>SSS1</option>
+                <option>SSS2</option>
+                <option>SSS3</option>
+                </select><hr><br>
+
+        <center><h3>PARENT OR GUARDIAN INFORMATION</h3></center><br><hr><br>
+
+            <label>Relationship to Student:</label><br>
+                <input type="radio" name="relationship" style="width:auto;"> Father  
+                <input type="radio" name="relationship" style="width:auto;"> Mother  
+                <input type="radio" name="relationship" style="width:auto;"> Guardian<br><br>
+
+            <label for="porgfirstname">Parent/Guardian First Name</label><br>
+            <input type="text" id="porgfirstname" placeholder="Enter first name"><br>
+
+            <label for="porglastname">Parent/Guardian Last Name</label><br>
+            <input type="text" id="porglastname" placeholder="Enter last name"><br>
+
+            <label for="porgmiddlename">Parent/Guardian Middle Name</label><br>
+            <input type="text" id="porgmiddlename" placeholder="Enter middle name"><br>
+
+            <label for="porgemailaddress">Parent/Guardian Email Address</label><br>
+            <input type="email" id="porgemailaddress" placeholder="example@gmail.com"><br>
+
+            <label for="porgphonenumber">Parent/Guardian Phone Number</label><br>
+            <input type="tel" id="porgphonenumber" placeholder="0000000000000"><br>
+
+            <label for="porgaddress">Parent/Guardian Address</label><br>
+            <input type="text" id="porgaddress" placeholder="Enter address"><hr><br>
+
+        <center><h3>PREVIOUS SCHOOL INFORMATION</h3></center><br><hr><br>
+
+            <label for="school">Previous School Name</label><br>
+            <input type="text" id="school" placeholder="Enter previous school name"><br>
+
+            <label for="lastclass">Last Class Attended</label><br>
+            <input type="text" id="lastclass" placeholder="e.g: Primary 5"><hr><br>
+
+        <center><h3>MEDICAL INFORMATION</h3></center><br><hr><br>
+
+            <label>Does the student have any disability?</label><br>
+                <input type="radio" name="disability" style="width:auto;"> Yes
+                <input type="radio" name="disability" style="width:auto;"> No<br><br>
+
+            <label for="disabilitydetails">If Yes, specify</label><br>
+            <input type="text" id="disabilitydetails" placeholder="Enter details" style="width:70%;  height:60px;"><br><br>
+
+            <label>Does the student have any allergies?</label><br>
+                <input type="radio" name="allergy" style="width:auto;"> Yes
+                <input type="radio" name="allergy" style="width:auto;"> No<br><br>
+
+            <label for="allergydetails">If Yes, specify</label><br>
+            <input type="text" id="allergydetails" placeholder="Enter details" style="width:70%;  height:60px;"><br><br>
+
+            <label for="bloodgroup">Blood Group</label><br>
+                <select id="bloodgroup"  style="width: 75%;">
+                    <option>Select Blood Group</option>
+                    <option>A+</option>
+                    <option>A-</option>
+                    <option>B+</option>
+                    <option>B-</option>
+                    <option>AB+</option>
+                    <option>AB-</option>
+                    <option>O+</option>
+                    <option>O-</option>
+                </select><br><br>
+
+            <label for="condition">Other Medical Conditions (If any)</label><br>
+            <input type="text" id="condition" placeholder="Enter Details" style="width:70%;  height:60px;"><hr><br>
+
+        <center><h3>DOCUMENTS SUBMITTED</h3></center><br><hr><br>
+
+            <input type="checkbox" style="width:auto;"> Birth Certificate<br>
+            <input type="checkbox" style="width:auto;"> Passport Photograph<br>
+            <input type="checkbox" style="width:auto;"> Previous School Result<hr><br>
+
+        <center><h3>DECLARATION</h3></center><br><hr><br>
+
+            <input type="checkbox" style="width:auto;">I certify that the information provided is true and correct.<br><br>
+            <label for="applicationdate">Application Date</label><br>
+            <input type="date" id="applicationdate"><br><br>
+
+        <center><button type="submit" style=" padding:10px; width:40%; border-radius:20px; font-size:17px; font-weight:bold; background-color:white; color:#003366; border:2px solid white;">Submit Form</button></center>
+
+    </form>
+    <br><br><br><hr><br>
+        <center> <a href="tables.html" style="color:white; background-color:#003366; padding:18px; border-radius:20px; text-decoration:none; font-weight:bold;"> View Student Record</a> </center>
+    <br><br><br>
+<footer style="font-size: small;">
+    <center> &copy; 2026 Elite Academy. All Rights Reserved.</center>
+</footer>
+</body>
+</html>
